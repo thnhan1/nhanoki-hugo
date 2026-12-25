@@ -1,4 +1,4 @@
-baseURL = 'https://thnhan1.github.io/nhanoki-hugo/'
+baseURL = 'https://blog.nhanbe.id.vn/'
 locale = 'en-US'
 title = 'Nhan'
 theme = 'nhanoki'
