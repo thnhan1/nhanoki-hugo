@@ -8,6 +8,22 @@ A minimalist Hugo theme focused on content, inspired by [stephango.com](https://
 
 - Hugo **extended** v0.146.0 or higher (uses new template system `_partials`, `_markup`).
 
+## Install Hugo
+
+Install Hugo Extended v0.146.0 or later. On Windows, use WinGet:
+
+```powershell
+winget install --id Hugo.Hugo.Extended --exact
+```
+
+On macOS or Linux, follow the [Hugo installation guide](https://gohugo.io/installation/).
+
+Verify the installation:
+
+```bash
+hugo version
+```
+
 ## Installation
 
 ```bash
@@ -48,6 +64,7 @@ theme = 'nhanoki'
 [params]
   author = "Your Name"
   description = "A short bio or tagline for your site"
+  showNewsletter = true # Set to false to hide the newsletter signup
 
   # Social profiles — used in JSON-LD structured data (Person.sameAs)
   [params.social]
@@ -226,6 +243,7 @@ A demo newsletter component placed between `<main>` and `<footer>` in `baseof.ht
 - Clicking **Subscribe** opens a modal dialog with a thank-you message.
 - No actual email is sent — it's purely demonstrative.
 - The dialog can be dismissed by clicking **OK** or clicking outside the dialog box.
+- Set `params.showNewsletter` to `false` in `hugo.toml` to hide the newsletter signup.
 - Edit the message in `_partials/newsletter.html`.
 
 ## SEO (built-in)
