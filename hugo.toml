@@ -1,12 +1,37 @@
-name = "nhanoki"
-license = "MIT"
-licenselink = "https://github.com/nhanth1/nhanoki/blob/main/LICENSE"
-description = "A minimal, content-focused Hugo theme inspired by Steph Ango's website"
-homepage = "https://github.com/nhanth1/nhanoki"
-tags = ["minimal", "blog", "responsive", "clean", "content-focused"]
-features = ["minimal", "responsive", "fast", "seo-friendly"]
-min_version = "0.146.0"
+baseURL = 'https://example.com/'
+locale = 'en-US'
+title = 'Nhan'
+theme = 'nhanoki'
 
-[author]
-  name = "Nhan"
-  homepage = "https://nhanth1.github.io"
+[params]
+  description = 'Minimalist notes on software, systems, and ideas.'
+  author = 'Nhan'
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
+    tabWidth = 2
+
+[outputs]
+  home = ['html', 'rss', 'json']
+
+[taxonomies]
+  tag = 'tags'
+
+[menu]
+  [[menu.main]]
+    name = 'Notes'
+    url = '/posts/'
+    weight = 10
+  [[menu.main]]
+    name = 'Tags'
+    url = '/tags/'
+    weight = 20
+  [[menu.main]]
+    name = 'About'
+    url = '/about/'
+    weight = 30
